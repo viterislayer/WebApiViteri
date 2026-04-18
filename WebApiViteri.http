@@ -1,0 +1,6 @@
+@WebApiViteri_HostAddress = http://localhost:5270
+
+GET {{WebApiViteri_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
